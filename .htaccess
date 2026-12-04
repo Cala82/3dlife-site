@@ -1,0 +1,20 @@
+# 3DLife — réglages du site
+Options -Indexes
+RewriteEngine On
+# Toujours en HTTPS et sans www
+RewriteCond %{HTTPS} off [OR]
+RewriteCond %{HTTP_HOST} ^www\. [NC]
+RewriteRule ^ https://3dlife.fr%{REQUEST_URI} [L,R=301]
+# Anciennes adresses du site Website Builder
+RewriteRule ^services/?$ /impression-3d.html [L,R=301]
+RewriteRule ^contact/?$ /devis.html [L,R=301]
+RewriteRule ^cgv-3dlife/?$ /cgv.html [L,R=301]
+# Mise en cache des images, styles et scripts
+<IfModule mod_expires.c>
+  ExpiresActive On
+  ExpiresByType image/jpeg "access plus 1 month"
+  ExpiresByType image/png "access plus 1 month"
+  ExpiresByType image/svg+xml "access plus 1 month"
+  ExpiresByType text/css "access plus 1 week"
+  ExpiresByType application/javascript "access plus 1 week"
+</IfModule>

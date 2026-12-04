@@ -1,0 +1,29 @@
+/* VOICE: atelier technique, précis, sobre — on montre la pièce, pas le discours.
+   IDEA: la vitrine d'atelier — chaque pièce posée sous un spot, sur fond gris métal.
+   PICTURE: une pièce en 3D qui tourne lentement sous un éclairage de studio.
+   COLOUR+TYPE: gris métal #1d2024, panneaux #262a2f, texte argent, bleu acier pâle pour les liens ; Barlow Condensed (signalétique industrielle) + Barlow.
+   LAYOUT: scène plein cadre en tête, puis sections sur fond métal, fiches au format « fiche technique », devis en arrivée. */
+:root{color-scheme:dark;--bg:#1d2024;--panel:#262a2f;--panel2:#2e3339;--line:#3b4148;--ink:#eceff2;--mute:#a3abb4;--steel:#b9d3e3}
+*{box-sizing:border-box;min-width:0}
+html{scroll-padding-top:72px;scroll-behavior:smooth}
+body{margin:0;background:var(--bg);color:var(--ink);font:17px/1.6 "Barlow",system-ui,sans-serif;overflow-x:clip}
+h1,h2,h3{font-family:"Barlow Condensed","Barlow",sans-serif;font-weight:600;line-height:1.05;text-wrap:balance;margin:0 0 .45em;letter-spacing:.005em}
+h2{font-size:clamp(34px,4.6vw,52px)}h3{font-size:24px;font-weight:600}
+p{margin:0 0 1em;max-width:66ch}a{color:var(--steel)}
+.band{padding:clamp(44px,6vw,96px) max(5vw,18px)}.wrap{max-width:1180px;margin:0 auto}
+.lead{font-size:19px;color:var(--mute)}
+.btn{display:inline-flex;align-items:center;min-height:48px;padding:0 24px;border-radius:4px;background:var(--ink);color:var(--bg);text-decoration:none;border:1.5px solid var(--ink);cursor:pointer;font:inherit;font-weight:600}
+.btn:hover{background:#fff}.btn.ghost{background:transparent;color:var(--ink);border-color:var(--line)}.btn.ghost:hover{border-color:var(--ink)}
+:focus-visible{outline:2px solid var(--steel);outline-offset:3px}
+@media (prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important}html{scroll-behavior:auto}}
+
+.top{position:sticky;top:0;z-index:10;display:flex;flex-wrap:wrap;gap:8px 28px;align-items:center;justify-content:space-between;padding:12px max(5vw,18px);background:rgba(29,32,36,.92);backdrop-filter:blur(8px);border-bottom:1px solid var(--line)}
+.logo{font-family:"Barlow Condensed",sans-serif;font-weight:700;font-size:26px;color:var(--ink);text-decoration:none}
+.top nav{display:flex;flex-wrap:wrap;gap:4px 22px}.top nav a{color:var(--mute);text-decoration:none;padding:8px 0}.top nav a:hover{color:var(--ink)}
+.top .btn{min-height:42px;padding:0 18px}
+
+footer{border-top:1px solid var(--line);background:#191b1f}
+.foot{display:grid;grid-template-columns:repeat(auto-fit,minmax(220px,1fr));gap:24px}
+.foot p{margin:0 0 .4em;color:var(--mute);font-size:15px}.foot strong{color:var(--ink)}
+.legal-text h2{font-size:30px;margin-top:1.4em}.legal-text .todo{background:#4a3c1e;color:#ffe6a8;padding:0 4px;border-radius:3px}
+@media(max-width:600px){.top{position:static}.top nav{gap:0 16px;font-size:15px}}

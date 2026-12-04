@@ -1,0 +1,79 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Demander un devis d'impression 3D ou de gravure – 3DLife</title>
+<meta name="description" content="Envoyez votre fichier STL, une photo ou votre idée et recevez un devis personnalisé pour une impression 3D, une modélisation ou une gravure laser.">
+<link rel="canonical" href="https://3dlife.fr/devis.html">
+<meta name="theme-color" content="#1d2024">
+<meta property="og:title" content="Demander un devis d'impression 3D ou de gravure – 3DLife"><meta property="og:description" content="Envoyez votre fichier STL, une photo ou votre idée et recevez un devis personnalisé pour une impression 3D, une modélisation ou une gravure laser."><meta property="og:type" content="website">
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Barlow+Condensed:wght@500;600;700&family=Barlow:wght@400;500;600&display=swap" rel="stylesheet">
+<link rel="icon" href="favicon.svg" type="image/svg+xml"><link rel="icon" href="favicon.ico" sizes="48x48"><link rel="apple-touch-icon" href="apple-touch-icon.png">
+<meta property="og:image" content="https://3dlife.fr/og-image.png">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<header class="top" id="top">
+  <a class="logo" href="index.html"><img src="logo.svg" alt="3DLife" width="118" height="40"></a>
+  <nav id="menu" aria-label="Navigation principale"><a href="impression-3d.html">Impression 3D</a><a href="modelisation-3d.html">Modélisation</a><a href="gravure-laser.html">Gravure laser</a><a href="realisations.html">Réalisations</a><a href="tarifs.html">Tarifs et FAQ</a></nav>
+  <a class="btn" href="devis.html">Demander un devis</a>
+  <button class="burger" type="button" aria-expanded="false" aria-controls="menu" aria-label="Ouvrir le menu">☰</button>
+</header>
+<main>
+<section class="band pagehead"><div class="wrap">
+  <p class="crumbs"><a href="index.html">Accueil</a> › Devis</p>
+  <h1>Demander un devis</h1><p class="lead">Décrivez votre projet et joignez votre fichier si vous en avez un. Réponse par e-mail avec un devis détaillé.</p>
+</div></section>
+<section class="band" id="devis" style="padding-top:12px"><div class="wrap devis-grid">
+  <form class="form" id="form" action="devis.php" method="post" enctype="multipart/form-data" novalidate>
+    <div class="row">
+      <div><label for="nom">Nom et prénom *</label><input id="nom" name="nom" autocomplete="name" required></div>
+      <div><label for="email">E-mail *</label><input id="email" name="email" type="email" autocomplete="email" required></div>
+    </div>
+    <div class="row">
+      <div><label for="tel">Téléphone</label><input id="tel" name="tel" type="tel" autocomplete="tel"></div>
+      <div><label for="type">Votre demande *</label>
+        <select id="type" name="type" required>
+          <option value="impression">Imprimer mon fichier</option>
+          <option value="modelisation">Modéliser une pièce</option>
+          <option value="gravure">Gravure laser</option>
+          <option value="catalogue">Commander un objet déco</option>
+          <option value="autre">Autre</option>
+        </select></div>
+    </div>
+    <div><label for="fichier">Fichier (facultatif)</label>
+      <div class="drop" id="drop"><input id="fichier" name="fichier" type="file" accept=".stl,.3mf,.obj,.step,.stp,.svg,.png,.jpg,.jpeg,.pdf">
+        <strong id="fname">Glissez votre fichier ici ou touchez pour le choisir</strong>
+        <small>STL, 3MF, OBJ, STEP, SVG, PNG, JPG ou PDF, 20 Mo maximum</small></div></div>
+    <div class="row">
+      <div><label for="qte">Quantité</label><input id="qte" name="qte" type="number" min="1" value="1" inputmode="numeric"></div>
+      <div><label for="couleur">Couleurs ou matière souhaitées</label><input id="couleur" name="couleur" placeholder="Ex. noir mat, PETG"></div>
+    </div>
+    <div><label for="message">Votre projet *</label><textarea id="message" name="message" required placeholder="Usage de la pièce, dimensions, délai souhaité…"></textarea></div>
+    <div class="hp" aria-hidden="true"><label for="site">Ne pas remplir</label><input id="site" name="site" tabindex="-1" autocomplete="off"></div>
+    <label class="check"><input type="checkbox" name="rgpd" id="rgpd" required> J'accepte que mes informations servent uniquement à répondre à ma demande (voir les <a href="mentions-legales.html">mentions légales</a>). *</label>
+    <div class="msg" id="msg" role="status" aria-live="polite"></div>
+    <div><button class="btn" type="submit" id="send">Envoyer ma demande</button></div>
+  </form>
+  <aside class="panel contact-side">
+    <h3>Autres moyens de contact</h3>
+    <p>E-mail</p><p><strong><a href="mailto:contact@3dlife.fr">contact@3dlife.fr</a></strong></p>
+    <p style="margin-top:14px">Téléphone</p><p><strong><a href="tel:+33651437376">06 51 43 73 76</a></strong></p>
+    <p style="margin-top:14px">Atelier</p><p><strong>Varennes-Jarcy (91)</strong></p><p>Retrait des commandes sur rendez-vous.</p>
+    <p style="margin-top:14px">Réseaux</p><p><a href="https://www.instagram.com/3dlife.fr/" rel="noopener">Instagram</a> · <a href="https://www.tiktok.com/@3dlife.fr" rel="noopener">TikTok</a></p>
+  </aside>
+</div></section>
+</main>
+<footer class="band">
+  <div class="wrap foot">
+    <div><p><img src="logo-complet.svg" alt="3DLife, impression 3D et gravure laser" width="190" height="80" style="display:block;height:auto;margin-bottom:10px"></p><p>Varennes-Jarcy (91480), Essonne</p></div>
+    <div><p><strong>Contact</strong></p><p><a href="mailto:contact@3dlife.fr">contact@3dlife.fr</a></p><p><a href="tel:+33651437376">06 51 43 73 76</a></p><p><a href="devis.html">Demander un devis</a></p></div>
+    <div><p><strong>Suivre l'atelier</strong></p><p><a href="https://www.instagram.com/3dlife.fr/" rel="noopener">Instagram @3dlife.fr</a></p><p><a href="https://www.tiktok.com/@3dlife.fr" rel="noopener">TikTok @3dlife.fr</a></p></div>
+    <div><p><strong>Informations</strong></p><p><a href="mentions-legales.html">Mentions légales</a></p><p><a href="cgv.html">Conditions générales de vente</a></p><p>© 2026 3DLife</p></div>
+  </div>
+</footer>
+<script src="main.js"></script>
+</body>
+</html>
