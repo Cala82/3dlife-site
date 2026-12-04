@@ -26,7 +26,7 @@ def head(title, desc, canon, extra=''):
 <link href="https://fonts.googleapis.com/css2?family=Barlow+Condensed:wght@500;600;700&family=Barlow:wght@400;500;600&display=swap" rel="stylesheet">
 <link rel="icon" href="favicon.svg" type="image/svg+xml"><link rel="icon" href="favicon.ico" sizes="48x48"><link rel="apple-touch-icon" href="apple-touch-icon.png">
 <meta property="og:image" content="https://3dlife.fr/og-image.png">
-<link rel="stylesheet" href="style.css">{extra}
+<link rel="stylesheet" href="style.css?v=3">{extra}
 </head>
 <body>
 '''
@@ -50,7 +50,7 @@ FOOTER = f'''<footer class="band">
     <div><p><strong>Informations</strong></p><p><a href="mentions-legales.html">Mentions légales</a></p><p><a href="cgv.html">Conditions générales de vente</a></p><p>© 2026 3DLife</p></div>
   </div>
 </footer>
-<script src="main.js"></script>
+<script src="main.js?v=3"></script>
 '''
 
 def cta(title='Un projet en tête ?', text='Envoyez votre fichier ou décrivez votre idée, le devis est gratuit.'):
@@ -92,6 +92,7 @@ LD = '\n<script type="application/ld+json">{"@context":"https://schema.org","@ty
 PAGES['index.html'] = (head('3DLife – Impression 3D et gravure laser en Essonne',
   "Impression 3D de vos fichiers, modélisation sur mesure et gravure laser à Varennes-Jarcy (91). Envoyez votre fichier STL et recevez un devis personnalisé.", '', LD),
 '''<section class="band stage home" id="accueil">
+  <img class="piece-img" id="piece-img" src="photos/piece-3d.png" alt="" aria-hidden="true">
   <canvas id="piece" aria-hidden="true"></canvas>
   <div class="wrap">
     <h1>Impression 3D et gravure laser sur mesure</h1>
@@ -120,8 +121,8 @@ PAGES['index.html'] = (head('3DLife – Impression 3D et gravure laser en Essonn
   <div class="vitrine" data-home></div>
   <p style="margin-top:26px"><a class="btn ghost" href="realisations.html">Toutes les réalisations</a></p>
 </div></section>
-''' + cta() + '''<script src="https://cdnjs.cloudflare.com/ajax/libs/three.js/r128/three.min.js"></script>
-<script src="piece3d.js"></script>
+''' + cta() + '''<script src="three.min.js?v=3"></script>
+<script src="piece3d.js?v=3"></script>
 ''', 'index.html')
 
 # ---------- Impression 3D ----------
