@@ -92,6 +92,7 @@ LD = '\n<script type="application/ld+json">{"@context":"https://schema.org","@ty
 PAGES['index.html'] = (head('3DLife – Impression 3D et gravure laser en Essonne',
   "Impression 3D de vos fichiers, modélisation sur mesure et gravure laser à Varennes-Jarcy (91). Envoyez votre fichier STL et recevez un devis personnalisé.", '', LD),
 '''<section class="band stage home" id="accueil">
+  <canvas id="piece" aria-hidden="true"></canvas>
   <div class="wrap">
     <h1>Impression 3D et gravure laser sur mesure</h1>
     <p class="lead">Atelier à Varennes-Jarcy, en Essonne. Envoyez votre fichier ou décrivez votre idée : vous recevez un devis personnalisé, sans engagement.</p>
@@ -119,7 +120,9 @@ PAGES['index.html'] = (head('3DLife – Impression 3D et gravure laser en Essonn
   <div class="vitrine" data-home></div>
   <p style="margin-top:26px"><a class="btn ghost" href="realisations.html">Toutes les réalisations</a></p>
 </div></section>
-''' + cta() + '''''', 'index.html')
+''' + cta() + '''<script src="https://cdnjs.cloudflare.com/ajax/libs/three.js/r128/three.min.js"></script>
+<script src="piece3d.js"></script>
+''', 'index.html')
 
 # ---------- Impression 3D ----------
 PAGES['impression-3d.html'] = (head('Impression 3D de vos fichiers STL en Essonne – 3DLife',
